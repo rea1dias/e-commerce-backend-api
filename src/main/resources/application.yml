@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5434/e-commerce-api
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+        hibernate:
+          format_sql: true
+
+jwt:
+  secret: c2VjdXJlLXNlY3JldC1rZXktZm9yLWUtY29tbWVyY2UtYmFja2VuZC1hcGktMjAyNg==
+  expiration: 86400000
