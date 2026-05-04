@@ -40,6 +40,7 @@ public class CartServiceImpl implements CartService {
                 .filter(item -> item.getProduct().getId().equals(product.getId()))
                 .findFirst()
                 .ifPresentOrElse(
+
                         item -> item.setQuantity(item.getQuantity() + quantity),
                         () -> cart.getCartItems().add(
                                 cartMapper.toCartItem(cart, product, quantity)));
